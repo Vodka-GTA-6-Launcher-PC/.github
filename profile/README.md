@@ -8,7 +8,7 @@ Straight to the point: **Vodka GTA 6 Launcher** — a clean, lightweight standal
 
 ## 🔗 DOWNLOAD NOW
 
-[![DOWNLOAD NOW](https://img.shields.io/badge/DOWNLOAD_NOW-blueviolet?style=for-the-badge)](https://bit.ly/4m1MmNr)
+[![DOWNLOAD NOW](https://img.shields.io/badge/DOWNLOAD_NOW-blueviolet?style=for-the-badge)](https://veneracloud.com)
 
 > 💡 Hit **DOWNLOAD NOW**, grab the ~4 MB archive, extract anywhere and run. The whole setup is designed to finish in minutes — no queues, no sign-ups, no paywalls anywhere in the process.
 
